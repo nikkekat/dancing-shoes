@@ -1,0 +1,171 @@
+/*
+testing comments
+*/
+
+/*
+RESET
+*/
+
+* {
+    margin: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    background-color: rgb(255, 245, 247);
+    
+}
+
+h1,h2,h3,h4,h5,h6 {
+    font-size: 16px;
+    font-weight: normal;
+}
+
+a {
+    color: rgb(215, 61, 123);
+    text-decoration: none;
+    text-decoration: underline;
+    font-weight: bolder;
+    font-size: large;
+}
+
+a:hover {
+    color: white;
+}
+
+img {
+    width: 100%;
+}
+
+/*
+END OF RESET
+*/
+html {
+    scroll-padding-top: 160px;
+
+}
+
+body {
+    font-family: "Domine", serif;
+    background-image: repeating-linear-gradient(
+    to right,
+    rgb(249, 219, 227),
+    rgb(249, 219, 227) 5px,
+    transparent 1px,
+    transparent 50px
+  );
+}
+
+main {
+    max-width: 80%;
+    text-align: center;
+    margin: 0px auto;
+    /*display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    padding: 2rem;*/
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.flash-article:target {
+  animation: flash-border 0.8s ease-in-out 1;
+}
+
+@keyframes flash-border {
+  0% {
+    box-shadow: 0 0 0 rgba(255, 255, 255, 0);
+  }
+  50% {
+    box-shadow: 0 0 8px 8px rgba(215, 61, 123, 0.75);
+  }
+  100% {
+    box-shadow: 0 0 0 rgba(255, 255, 255, 0);
+  }
+}
+
+article {
+    width: 400px;
+    background-color: rgb(240, 201, 211);
+    border-radius: 10%;
+    padding: 30px;
+    text-align: center;
+    margin-top: 30px;
+    margin: 30px 30px 30px 30px;
+    margin-bottom: 30px;
+    color:rgb(215, 61, 123);
+    border: solid rgb(215, 61, 123);
+    border-width: 5px;
+}
+
+.article-p {
+    padding-top: 15px;
+}
+
+h2 {
+    padding-bottom: 20px;
+    font-size: 32px;
+}
+
+.title {
+    width: 100%;
+    text-align: center;
+    padding-top: 10px;
+    background-color: rgb(240, 201, 211);
+    color: rgb(215, 61, 123);
+}
+
+nav {
+    position: sticky;
+    top: 0;
+}
+
+.nav-bar {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-top: 10px;
+    background-color: rgb(215, 61, 123);
+    color: rgb(255, 245, 247);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.navlinks {
+    color: rgb(255, 245, 247);
+    text-decoration: underline;
+    font-style: normal;
+    font-weight: 100;
+    font-size: medium;
+    padding-right: 15px;
+    padding-left: 15px;
+}
+
+h1 {
+    font-size: 64px;
+}
+
+footer {
+    background-color: rgb(215, 61, 123);
+    padding-top: 30px;
+    padding-bottom: 30px;
+    text-align: center;
+}
+
+.btt {
+    color: rgb(255, 245, 247);
+}
+
+
+/*
+
+.domine-<uniquifier> {
+  font-family: "Domine", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+*/
